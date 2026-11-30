@@ -1,5 +1,57 @@
 [
   {
+    "id": "monterrey-2026-11-30-refuerza-monterrey-limpieza-en-la-basilica-suman-22",
+    "municipio": "monterrey",
+    "titulo": "REFUERZA MONTERREY LIMPIEZA EN LA BASÍLICA; SUMAN 22 TONELADAS DE BASURA",
+    "fecha": "2026-11-30",
+    "url": "https://www.monterrey.gob.mx/noticias/refuerza-monterrey-limpieza-en-la-bas%C3%ADlica-suman-22-toneladas-de-basura/",
+    "clave": "https://www.monterrey.gob.mx/noticias/refuerza-monterrey-limpieza-en-la-bas%C3%ADlica-suman-22-toneladas-de-basura/",
+    "foto": "/avisos/monterrey-2026-11-30-refuerza-monterrey-limpieza-en-la-basilica-suman-22.webp",
+    "foto_original": "https://storage.googleapis.com/mty-cms-static-production/media/images/3_B.width-1600.jpg",
+    "capturado": "2026-11-30T20:07:18.385Z",
+    "foto_ancho": 640,
+    "foto_alto": 427
+  },
+  {
+    "id": "monterrey-2026-11-30-reconocera-monterrey-a-tres-medicos-y-a-la-tecnica-medica-de",
+    "municipio": "monterrey",
+    "titulo": "Reconocerá Monterrey a tres médicos y a la Técnica Médica de la UANL con Medalla al Mérito “Dr. Carlos Canseco”",
+    "fecha": "2026-11-30",
+    "url": "https://www.monterrey.gob.mx/noticias/reconocer%C3%A1-monterrey-a-tres-m%C3%A9dicos-y-a-la-t%C3%A9cnica-m%C3%A9dica-de-la-uanl-con-medalla-al-m%C3%A9rito-dr-carlos-canseco/",
+    "clave": "https://www.monterrey.gob.mx/noticias/reconocer%C3%A1-monterrey-a-tres-m%C3%A9dicos-y-a-la-t%C3%A9cnica-m%C3%A9dica-de-la-uanl-con-medalla-al-m%C3%A9rito-dr-carlos-canseco/",
+    "foto": "/avisos/monterrey-2026-11-30-reconocera-monterrey-a-tres-medicos-y-a-la-tecnica-medica-de.webp",
+    "foto_original": "https://storage.googleapis.com/mty-cms-static-production/media/images/1_CABILDO.width-1600.jpg",
+    "capturado": "2026-11-30T20:07:14.467Z",
+    "foto_ancho": 640,
+    "foto_alto": 427
+  },
+  {
+    "id": "guadalupe-2026-11-29-invita-guadalupe-a-participar-en-consulta-ciudadana",
+    "municipio": "guadalupe",
+    "titulo": "Invita Guadalupe a participar en consulta ciudadana",
+    "fecha": "2026-11-29",
+    "url": "https://guadalupe.gob.mx/noticia/invita-guadalupe-a-participar-en-consulta-ciudadana",
+    "clave": "https://guadalupe.gob.mx/noticia/invita-guadalupe-a-participar-en-consulta-ciudadana",
+    "foto": "/avisos/guadalupe-2026-11-29-invita-guadalupe-a-participar-en-consulta-ciudadana.webp",
+    "foto_original": "https://guadalupe.gob.mx/assets/noticias/invita-guadalupe-a-participar-en-consulta-ciudadana/whatsapp-image-2026-11-29-at-11.52.55-(1).jpeg",
+    "capturado": "2026-11-30T20:07:26.047Z",
+    "foto_ancho": 640,
+    "foto_alto": 427
+  },
+  {
+    "id": "guadalupe-2026-11-29-proyecta-hector-garcia-su-trabajo-hacia-nuevo-leon",
+    "municipio": "guadalupe",
+    "titulo": "Proyecta Héctor García su trabajo hacia Nuevo León",
+    "fecha": "2026-11-29",
+    "url": "https://guadalupe.gob.mx/noticia/proyecta-hector-garcia-su-trabajo-hacia-nuevo-leon",
+    "clave": "https://guadalupe.gob.mx/noticia/proyecta-hector-garcia-su-trabajo-hacia-nuevo-leon",
+    "foto": "/avisos/guadalupe-2026-11-29-proyecta-hector-garcia-su-trabajo-hacia-nuevo-leon.webp",
+    "foto_original": "https://guadalupe.gob.mx/assets/noticias/proyecta-hector-garcia-su-trabajo-hacia-nuevo-leon/whatsapp-image-2026-11-28-at-16.25.52-(3).jpeg",
+    "capturado": "2026-11-30T20:07:24.140Z",
+    "foto_ancho": 640,
+    "foto_alto": 426
+  },
+  {
     "id": "monterrey-2026-11-29-con-el-encendido-del-pino-monterrey-arranca-la-regia-navidad",
     "municipio": "monterrey",
     "titulo": "Con el encendido del pino, Monterrey arranca la Regia Navidad 2026",
@@ -11,6 +63,32 @@
     "capturado": "2026-11-30T14:49:57.945Z",
     "foto_ancho": 640,
     "foto_alto": 427
+  },
+  {
+    "id": "guadalupe-2026-11-28-aplicara-guadalupe-10-mil-vacunas-en-campana-masiva",
+    "municipio": "guadalupe",
+    "titulo": "Aplicará Guadalupe 10 mil vacunas en campaña masiva",
+    "fecha": "2026-11-28",
+    "url": "https://guadalupe.gob.mx/noticia/aplicara-guadalupe-10-mil-vacunas-en-campana-masiva",
+    "clave": "https://guadalupe.gob.mx/noticia/aplicara-guadalupe-10-mil-vacunas-en-campana-masiva",
+    "foto": "/avisos/guadalupe-2026-11-28-aplicara-guadalupe-10-mil-vacunas-en-campana-masiva.webp",
+    "foto_original": "https://guadalupe.gob.mx/assets/noticias/aplicara-guadalupe-10-mil-vacunas-en-campana-masiva/whatsapp-image-2026-11-28-at-10.58.09-(1).jpeg",
+    "capturado": "2026-11-30T20:07:27.804Z",
+    "foto_ancho": 640,
+    "foto_alto": 426
+  },
+  {
+    "id": "guadalupe-2026-11-27-comparte-guadalupe-expediente-de-proteccion-del-cerro-de-la",
+    "municipio": "guadalupe",
+    "titulo": "Comparte Guadalupe expediente de protección del Cerro de La Silla",
+    "fecha": "2026-11-27",
+    "url": "https://guadalupe.gob.mx/noticia/comparte-guadalupe-expediente-de-proteccion-del-cerro-de-la-silla",
+    "clave": "https://guadalupe.gob.mx/noticia/comparte-guadalupe-expediente-de-proteccion-del-cerro-de-la-silla",
+    "foto": "/avisos/guadalupe-2026-11-27-comparte-guadalupe-expediente-de-proteccion-del-cerro-de-la.webp",
+    "foto_original": "https://guadalupe.gob.mx/assets/noticias/comparte-guadalupe-expediente-de-proteccion-del-cerro-de-la-silla/whatsapp-image-2026-11-27-at-12.12.30.jpeg",
+    "capturado": "2026-11-30T20:07:29.709Z",
+    "foto_ancho": 640,
+    "foto_alto": 426
   },
   {
     "id": "escobedo-2026-11-27-fortalece-escobedo-profesionalizacion-policial-con-cursos",
@@ -37,6 +115,19 @@
     "capturado": "2026-11-28T02:34:17.322Z",
     "foto_ancho": 640,
     "foto_alto": 427
+  },
+  {
+    "id": "guadalupe-2026-11-26-refuerza-guadalupe-vacunacion-contra-influenza-y-covid",
+    "municipio": "guadalupe",
+    "titulo": "Refuerza Guadalupe vacunación contra influenza y Covid",
+    "fecha": "2026-11-26",
+    "url": "https://guadalupe.gob.mx/noticia/refuerza-guadalupe-vacunacion-contra-influenza-y-covid",
+    "clave": "https://guadalupe.gob.mx/noticia/refuerza-guadalupe-vacunacion-contra-influenza-y-covid",
+    "foto": "/avisos/guadalupe-2026-11-26-refuerza-guadalupe-vacunacion-contra-influenza-y-covid.webp",
+    "foto_original": "https://guadalupe.gob.mx/assets/noticias/refuerza-guadalupe-vacunacion-contra-influenza-y-covid/whatsapp-image-2026-11-26-at-15.49.54.jpeg",
+    "capturado": "2026-11-30T20:07:31.615Z",
+    "foto_ancho": 640,
+    "foto_alto": 426
   },
   {
     "id": "escobedo-2026-11-26-crece-en-escobedo-inversion-hotelera-y-generacion-de-empleos",
