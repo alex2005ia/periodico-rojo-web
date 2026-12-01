@@ -1,5 +1,70 @@
 [
   {
+    "id": "san-pedro-2026-11-30-comparte-san-pedro-buenas-practicas-con-inegi-y-municipios",
+    "municipio": "san-pedro",
+    "titulo": "Comparte San Pedro buenas prácticas con INEGI y municipios",
+    "fecha": "2026-11-30",
+    "url": "https://blog.sanpedro.gob.mx/news/comparte-san-pedro-buenas-practicas-con-inegi-y-municipios/",
+    "clave": "https://blog.sanpedro.gob.mx/news/comparte-san-pedro-buenas-practicas-con-inegi-y-municipios/",
+    "foto": "/avisos/san-pedro-2026-11-30-comparte-san-pedro-buenas-practicas-con-inegi-y-municipios.webp",
+    "foto_original": "https://blog.sanpedro.gob.mx/wp-content/uploads/2026/11/blog-5534-f1b8.jpeg",
+    "capturado": "2026-12-01T03:37:43.193Z",
+    "foto_ancho": 640,
+    "foto_alto": 426
+  },
+  {
+    "id": "san-pedro-2026-11-30-registra-75-de-avance-la-construccion-del-centro-integral-de",
+    "municipio": "san-pedro",
+    "titulo": "Registra 75% de avance la construcción del Centro Integral de Atención a la Mujer de San Pedro",
+    "fecha": "2026-11-30",
+    "url": "https://blog.sanpedro.gob.mx/news/registra-75-de-avance-la-construccion-del-centro-integral-de-atencion-a-la-mujer-de-san-pedro/",
+    "clave": "https://blog.sanpedro.gob.mx/news/registra-75-de-avance-la-construccion-del-centro-integral-de-atencion-a-la-mujer-de-san-pedro/",
+    "foto": "/avisos/san-pedro-2026-11-30-registra-75-de-avance-la-construccion-del-centro-integral-de.webp",
+    "foto_original": "https://blog.sanpedro.gob.mx/wp-content/uploads/2026/11/blog-5539-378f.jpeg",
+    "capturado": "2026-12-01T03:37:41.141Z",
+    "foto_ancho": 640,
+    "foto_alto": 427
+  },
+  {
+    "id": "guadalupe-2026-11-30-presenta-guadalupe-nuevo-modelo-de-atencion-a-mujeres",
+    "municipio": "guadalupe",
+    "titulo": "Presenta Guadalupe nuevo modelo de atención a mujeres violentadas",
+    "fecha": "2026-11-30",
+    "url": "https://guadalupe.gob.mx/noticia/presenta-guadalupe-nuevo-modelo-de-atencion-a-mujeres-violentadas",
+    "clave": "https://guadalupe.gob.mx/noticia/presenta-guadalupe-nuevo-modelo-de-atencion-a-mujeres-violentadas",
+    "foto": "/avisos/guadalupe-2026-11-30-presenta-guadalupe-nuevo-modelo-de-atencion-a-mujeres.webp",
+    "foto_original": "https://guadalupe.gob.mx/assets/noticias/presenta-guadalupe-nuevo-modelo-de-atencion-a-mujeres-violentadas/whatsapp-image-2026-11-30-at-15.31.24.jpeg",
+    "capturado": "2026-12-01T03:37:34.839Z",
+    "foto_ancho": 640,
+    "foto_alto": 426
+  },
+  {
+    "id": "monterrey-2026-11-30-monterrey-proyecta-ingresos-por-10-mil-425-millones-de-pesos",
+    "municipio": "monterrey",
+    "titulo": "Monterrey proyecta ingresos por 10 mil 425 millones de pesos para 2027 y descarta nueva deuda",
+    "fecha": "2026-11-30",
+    "url": "https://www.monterrey.gob.mx/noticias/monterrey-proyecta-ingresos-por-10-mil-425-millones-de-pesos-para-2027-y-descarta-nueva-deuda/",
+    "clave": "https://www.monterrey.gob.mx/noticias/monterrey-proyecta-ingresos-por-10-mil-425-millones-de-pesos-para-2027-y-descarta-nueva-deuda/",
+    "foto": "/avisos/monterrey-2026-11-30-monterrey-proyecta-ingresos-por-10-mil-425-millones-de-pesos.webp",
+    "foto_original": "https://storage.googleapis.com/mty-cms-static-production/media/images/4_CABILDO.width-1600.jpg",
+    "capturado": "2026-12-01T03:37:29.830Z",
+    "foto_ancho": 640,
+    "foto_alto": 427
+  },
+  {
+    "id": "monterrey-2026-11-30-avalan-en-cabildo-a-los-galardonados-de-la-medalla",
+    "municipio": "monterrey",
+    "titulo": "AVALAN EN CABILDO A LOS GALARDONADOS DE LA MEDALLA “GUARDIANES DE MONTERREY” 2026",
+    "fecha": "2026-11-30",
+    "url": "https://www.monterrey.gob.mx/noticias/avalan-en-cabildo-a-los-galardonados-de-la-medalla-guardianes-de-monterrey-2026/",
+    "clave": "https://www.monterrey.gob.mx/noticias/avalan-en-cabildo-a-los-galardonados-de-la-medalla-guardianes-de-monterrey-2026/",
+    "foto": "/avisos/monterrey-2026-11-30-avalan-en-cabildo-a-los-galardonados-de-la-medalla.webp",
+    "foto_original": "https://storage.googleapis.com/mty-cms-static-production/media/images/3_CABILDO.width-1600.jpg",
+    "capturado": "2026-12-01T03:37:26.029Z",
+    "foto_ancho": 640,
+    "foto_alto": 427
+  },
+  {
     "id": "monterrey-2026-11-30-refuerza-monterrey-limpieza-en-la-basilica-suman-22",
     "municipio": "monterrey",
     "titulo": "REFUERZA MONTERREY LIMPIEZA EN LA BASÍLICA; SUMAN 22 TONELADAS DE BASURA",
@@ -76,6 +141,19 @@
     "capturado": "2026-11-30T20:07:27.804Z",
     "foto_ancho": 640,
     "foto_alto": 426
+  },
+  {
+    "id": "garcia-2026-11-27-inaugura-manuel-guerra-cavazos-nuevo-acceso-deprimido-a",
+    "municipio": "garcia",
+    "titulo": "Inaugura Manuel Guerra Cavazos nuevo acceso deprimido a Santa María",
+    "fecha": "2026-11-27",
+    "url": "https://garcia.gob.mx/generales/inaugura-manuel-guerra-cavazos-nuevo-acceso-deprimido-a-santa-maria/",
+    "clave": "https://garcia.gob.mx/generales/inaugura-manuel-guerra-cavazos-nuevo-acceso-deprimido-a-santa-maria/",
+    "foto": "/avisos/garcia-2026-11-27-inaugura-manuel-guerra-cavazos-nuevo-acceso-deprimido-a.webp",
+    "foto_original": "https://garcia.gob.mx/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-2.54.03-PM-1-1024x683.jpeg",
+    "capturado": "2026-12-01T03:37:37.215Z",
+    "foto_ancho": 640,
+    "foto_alto": 427
   },
   {
     "id": "guadalupe-2026-11-27-comparte-guadalupe-expediente-de-proteccion-del-cerro-de-la",
@@ -579,6 +657,19 @@
     "foto": "/avisos/monterrey-2026-11-19-presenta-adrian-de-la-garza-avances-de-monterrey-ante.webp",
     "foto_original": "https://storage.googleapis.com/mty-cms-static-production/media/images/4_CAINTRA.width-1600.jpg",
     "capturado": "2026-11-19T20:06:20.279Z",
+    "foto_ancho": 640,
+    "foto_alto": 427
+  },
+  {
+    "id": "garcia-2026-11-18-anuncia-manuel-guerra-cavazos-acceso-deprimido-en-santa",
+    "municipio": "garcia",
+    "titulo": "Anuncia Manuel Guerra Cavazos acceso deprimido en Santa Maria en próximos días.",
+    "fecha": "2026-11-18",
+    "url": "https://garcia.gob.mx/generales/anuncia-manuel-guerra-cavazos-acceso-deprimido-en-santa-maria-en-proximos-dias/",
+    "clave": "https://garcia.gob.mx/generales/anuncia-manuel-guerra-cavazos-acceso-deprimido-en-santa-maria-en-proximos-dias/",
+    "foto": "/avisos/garcia-2026-11-18-anuncia-manuel-guerra-cavazos-acceso-deprimido-en-santa.webp",
+    "foto_original": "https://garcia.gob.mx/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-2.50.16-PM-1024x683.jpeg",
+    "capturado": "2026-12-01T03:37:38.873Z",
     "foto_ancho": 640,
     "foto_alto": 427
   },
