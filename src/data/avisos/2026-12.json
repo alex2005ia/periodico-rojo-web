@@ -1,5 +1,57 @@
 [
   {
+    "id": "guadalupe-2026-12-02-solicita-licencia-alcalde-hector-garcia-para-registrarse",
+    "municipio": "guadalupe",
+    "titulo": "Solicita licencia alcalde Héctor García para registrarse como precandidato a la gubernatura de Nuevo León",
+    "fecha": "2026-12-02",
+    "url": "https://guadalupe.gob.mx/noticia/solicita-licencia-alcalde-hector-garcia-para-registrarse-como-precandidato-a-la-gubernatura-de-nuevo-leon",
+    "clave": "https://guadalupe.gob.mx/noticia/solicita-licencia-alcalde-hector-garcia-para-registrarse-como-precandidato-a-la-gubernatura-de-nuevo-leon",
+    "foto": "/avisos/guadalupe-2026-12-02-solicita-licencia-alcalde-hector-garcia-para-registrarse.webp",
+    "foto_original": "https://guadalupe.gob.mx/assets/noticias/solicita-licencia-alcalde-hector-garcia-para-registrarse-como-precandidato-a-la-gubernatura-de-nuevo-leon/whatsapp-image-2026-12-02-at-14.22.13.jpeg",
+    "capturado": "2026-12-02T21:07:54.745Z",
+    "foto_ancho": 640,
+    "foto_alto": 427
+  },
+  {
+    "id": "monterrey-2026-12-02-interviene-gobierno-de-monterrey-tiradero-clandestino-en-la",
+    "municipio": "monterrey",
+    "titulo": "INTERVIENE GOBIERNO DE MONTERREY TIRADERO CLANDESTINO EN LA ZONA NORTE",
+    "fecha": "2026-12-02",
+    "url": "https://www.monterrey.gob.mx/noticias/interviene-gobierno-de-monterrey-tiradero-clandestino-en-la-zona-norte/",
+    "clave": "https://www.monterrey.gob.mx/noticias/interviene-gobierno-de-monterrey-tiradero-clandestino-en-la-zona-norte/",
+    "foto": "/avisos/monterrey-2026-12-02-interviene-gobierno-de-monterrey-tiradero-clandestino-en-la.webp",
+    "foto_original": "https://storage.googleapis.com/mty-cms-static-production/media/images/3_zona_norte.width-1600.jpg",
+    "capturado": "2026-12-02T21:07:49.480Z",
+    "foto_ancho": 640,
+    "foto_alto": 358
+  },
+  {
+    "id": "garcia-2026-12-01-lanza-manuel-guerra-cavazos-programa-de-descuentazos-y",
+    "municipio": "garcia",
+    "titulo": "LANZA MANUEL GUERRA CAVAZOS PROGRAMA DE DESCUENTAZOS Y CUOTAS ÚNICAS EN EL PAGO DEL PREDIAL",
+    "fecha": "2026-12-01",
+    "url": "https://garcia.gob.mx/generales/lanza-manuel-guerra-cavazos-programa-de-descuentazos-y-cuotas-unicas-en-el-pago-del-predial/",
+    "clave": "https://garcia.gob.mx/generales/lanza-manuel-guerra-cavazos-programa-de-descuentazos-y-cuotas-unicas-en-el-pago-del-predial/",
+    "foto": "/avisos/garcia-2026-12-01-lanza-manuel-guerra-cavazos-programa-de-descuentazos-y.webp",
+    "foto_original": "https://garcia.gob.mx/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-12.52.55-PM-593x1024.jpeg",
+    "capturado": "2026-12-02T21:07:58.750Z",
+    "foto_ancho": 593,
+    "foto_alto": 1024
+  },
+  {
+    "id": "guadalupe-2026-12-01-enciende-guadalupe-la-navidad",
+    "municipio": "guadalupe",
+    "titulo": "Enciende Guadalupe la Navidad",
+    "fecha": "2026-12-01",
+    "url": "https://guadalupe.gob.mx/noticia/enciende-guadalupe-la-navidad",
+    "clave": "https://guadalupe.gob.mx/noticia/enciende-guadalupe-la-navidad",
+    "foto": "/avisos/guadalupe-2026-12-01-enciende-guadalupe-la-navidad.webp",
+    "foto_original": "https://guadalupe.gob.mx/assets/noticias/enciende-guadalupe-la-navidad/whatsapp-image-2026-12-01-at-19.06.13.jpeg",
+    "capturado": "2026-12-02T21:07:56.453Z",
+    "foto_ancho": 640,
+    "foto_alto": 427
+  },
+  {
     "id": "monterrey-2026-12-01-adrian-de-la-garza-llama-a-priorizar-calidad-de-vida-y-paz",
     "municipio": "monterrey",
     "titulo": "Adrián de la Garza llama a priorizar calidad de vida y paz durante la Cumbre de Alcaldes 2026",
