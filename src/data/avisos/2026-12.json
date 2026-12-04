@@ -1,5 +1,30 @@
 [
   {
+    "id": "monterrey-2026-12-03-firma-adrian-de-la-garza-convenio-con-instituto-nuevo",
+    "municipio": "monterrey",
+    "titulo": "Firma Adrián de la Garza convenio con Instituto Nuevo Amanecer para reforzar atención en el DIF Monterrey",
+    "fecha": "2026-12-03",
+    "url": "https://www.monterrey.gob.mx/noticias/firma-adri%C3%A1n-de-la-garza-convenio-con-instituto-nuevo-amanecer-para-reforzar-atenci%C3%B3n-en-el-dif-monterrey/",
+    "clave": "https://www.monterrey.gob.mx/noticias/firma-adri%C3%A1n-de-la-garza-convenio-con-instituto-nuevo-amanecer-para-reforzar-atenci%C3%B3n-en-el-dif-monterrey/",
+    "foto": null,
+    "foto_original": null,
+    "capturado": "2026-12-04T03:21:42.479Z",
+    "sin_foto": "menores"
+  },
+  {
+    "id": "monterrey-2026-12-03-inauguracion-exposiciones-oda-guadalupana-celebrando-500",
+    "municipio": "monterrey",
+    "titulo": "INAUGURACIÓN EXPOSICIONES “ODA GUADALUPANA. CELEBRANDO 500 AÑOS” Y “VIII BIENAL. EL BAUTISMO”.",
+    "fecha": "2026-12-03",
+    "url": "https://www.monterrey.gob.mx/noticias/inauguraci%C3%B3n-exposiciones-oda-guadalupana-celebrando-500-a%C3%B1os-y-viii-bienal-el-bautismo/",
+    "clave": "https://www.monterrey.gob.mx/noticias/inauguraci%C3%B3n-exposiciones-oda-guadalupana-celebrando-500-a%C3%B1os-y-viii-bienal-el-bautismo/",
+    "foto": "/avisos/monterrey-2026-12-03-inauguracion-exposiciones-oda-guadalupana-celebrando-500.webp",
+    "foto_original": "https://storage.googleapis.com/mty-cms-static-production/media/images/4_VIRGEN.width-1600.jpg",
+    "capturado": "2026-12-04T03:21:38.420Z",
+    "foto_ancho": 640,
+    "foto_alto": 426
+  },
+  {
     "id": "garcia-2026-12-03-celebra-garcia-mas-de-300-adopciones-responsables-con-el",
     "municipio": "garcia",
     "titulo": "Celebra García más de 300 adopciones responsables con el programa “Adopta con Amor”",
@@ -24,6 +49,19 @@
     "capturado": "2026-12-03T16:05:48.228Z",
     "foto_ancho": 640,
     "foto_alto": 396
+  },
+  {
+    "id": "escobedo-2026-12-02-llega-la-magia-de-la-navidad-a-escobedo-con-encendido-de",
+    "municipio": "escobedo",
+    "titulo": "LLEGA LA MAGIA DE LA NAVIDAD A ESCOBEDO CON ENCENDIDO DE PINOS",
+    "fecha": "2026-12-02",
+    "url": "https://escobedo.gob.mx/?p=notas&a=20261202",
+    "clave": "https://escobedo.gob.mx/?p=notas&a=20261202#1796332440",
+    "foto": "/avisos/escobedo-2026-12-02-llega-la-magia-de-la-navidad-a-escobedo-con-encendido-de.webp",
+    "foto_original": "https://escobedo.gob.mx/notas/20261202/im00-1796332440.jpg",
+    "capturado": "2026-12-04T03:21:43.742Z",
+    "foto_ancho": 640,
+    "foto_alto": 426
   },
   {
     "id": "san-pedro-2026-12-02-renueva-san-pedro-imagen-y-rutas-del-servicio-de-recoleccion",
@@ -76,6 +114,19 @@
     "capturado": "2026-12-02T21:07:49.480Z",
     "foto_ancho": 640,
     "foto_alto": 358
+  },
+  {
+    "id": "escobedo-2026-12-01-escobedo-lleva-su-modelo-de-gobierno-a-cumbre-de-alcaldes",
+    "municipio": "escobedo",
+    "titulo": "ESCOBEDO LLEVA SU MODELO DE GOBIERNO A CUMBRE DE ALCALDES",
+    "fecha": "2026-12-01",
+    "url": "https://escobedo.gob.mx/?p=notas&a=20261201",
+    "clave": "https://escobedo.gob.mx/?p=notas&a=20261201#1796332358",
+    "foto": "/avisos/escobedo-2026-12-01-escobedo-lleva-su-modelo-de-gobierno-a-cumbre-de-alcaldes.webp",
+    "foto_original": "https://escobedo.gob.mx/notas/20261201/im00-1796332358.jpg",
+    "capturado": "2026-12-04T03:21:45.636Z",
+    "foto_ancho": 640,
+    "foto_alto": 480
   },
   {
     "id": "garcia-2026-12-01-lanza-manuel-guerra-cavazos-programa-de-descuentazos-y",
