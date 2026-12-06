@@ -1,11 +1,11 @@
 {
   "monterrey": {
-    "ultimo_exito": "2026-12-05",
+    "ultimo_exito": "2026-12-06",
     "leidos": 12,
     "ultimo_error": null
   },
   "guadalupe": {
-    "ultimo_exito": "2026-12-05",
+    "ultimo_exito": "2026-12-06",
     "leidos": 9,
     "ultimo_error": {
       "fecha": "2026-11-15",
@@ -14,17 +14,21 @@
     }
   },
   "escobedo": {
-    "ultimo_exito": "2026-12-05",
+    "ultimo_exito": "2026-12-06",
     "leidos": 25,
     "ultimo_error": null
   },
   "garcia": {
     "ultimo_exito": "2026-12-05",
     "leidos": 10,
-    "ultimo_error": null
+    "ultimo_error": {
+      "fecha": "2026-12-06",
+      "mensaje": "https://garcia.gob.mx/wp-json/wp/v2/posts?per_page=10: fetch failed",
+      "resuelto": false
+    }
   },
   "san-pedro": {
-    "ultimo_exito": "2026-12-05",
+    "ultimo_exito": "2026-12-06",
     "leidos": 10,
     "ultimo_error": {
       "fecha": "2026-11-24",
@@ -33,7 +37,7 @@
     }
   },
   "san-nicolas": {
-    "ultimo_exito": "2026-12-05",
+    "ultimo_exito": "2026-12-06",
     "leidos": 121,
     "ultimo_error": null
   }
