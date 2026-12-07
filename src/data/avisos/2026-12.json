@@ -1,5 +1,18 @@
 [
   {
+    "id": "san-pedro-2026-12-06-registran-desfiles-navidenos-de-san-pedro-asistencia-record",
+    "municipio": "san-pedro",
+    "titulo": "Registran desfiles navideños de San Pedro asistencia récord de 60 mil personas",
+    "fecha": "2026-12-06",
+    "url": "https://blog.sanpedro.gob.mx/news/registran-desfiles-navidenos-de-san-pedro-asistencia-record-de-60-mil-personas/",
+    "clave": "https://blog.sanpedro.gob.mx/news/registran-desfiles-navidenos-de-san-pedro-asistencia-record-de-60-mil-personas/",
+    "foto": "/avisos/san-pedro-2026-12-06-registran-desfiles-navidenos-de-san-pedro-asistencia-record.webp",
+    "foto_original": "https://blog.sanpedro.gob.mx/wp-content/uploads/2026/12/blog-5554-35e5.jpeg",
+    "capturado": "2026-12-07T20:35:15.125Z",
+    "foto_ancho": 640,
+    "foto_alto": 360
+  },
+  {
     "id": "monterrey-2026-12-06-gobierno-de-monterrey-y-vecinos-de-la-rioja-crean-villa",
     "municipio": "monterrey",
     "titulo": "Gobierno de Monterrey y vecinos de La Rioja crean villa navideña con material reciclado",
@@ -39,6 +52,19 @@
     "foto_alto": 480
   },
   {
+    "id": "guadalupe-2026-12-04-guadalupe-nos-mueve-suspendera-su-servicio-el-proximo-martes",
+    "municipio": "guadalupe",
+    "titulo": "“Guadalupe Nos Mueve” Suspenderá su servicio el próximo martes 8 de diciembre",
+    "fecha": "2026-12-04",
+    "url": "https://guadalupe.gob.mx/noticia/guadalupe-nos-mueve-suspendera-su-servicio-el-proximo-martes-8-de-diciembre",
+    "clave": "https://guadalupe.gob.mx/noticia/guadalupe-nos-mueve-suspendera-su-servicio-el-proximo-martes-8-de-diciembre",
+    "foto": "/avisos/guadalupe-2026-12-04-guadalupe-nos-mueve-suspendera-su-servicio-el-proximo-martes.webp",
+    "foto_original": "https://guadalupe.gob.mx/assets/noticias/guadalupe-nos-mueve-suspendera-su-servicio-el-proximo-martes-8-de-diciembre/whatsapp-image-2026-12-04-at-11.08.43.jpeg",
+    "capturado": "2026-12-07T20:35:12.125Z",
+    "foto_ancho": 640,
+    "foto_alto": 800
+  },
+  {
     "id": "san-pedro-2026-12-04-realiza-san-pedro-limpieza-preventiva-de-drenaje-pluvial-en",
     "municipio": "san-pedro",
     "titulo": "Realiza San Pedro limpieza preventiva de drenaje pluvial en Vía Popilia",
@@ -61,6 +87,19 @@
     "foto": "/avisos/monterrey-2026-12-04-otorga-monterrey-medalla-al-merito-diego-de-montemayor-al.webp",
     "foto_original": "https://storage.googleapis.com/mty-cms-static-production/media/images/2_CABILDO.width-1600.jpg",
     "capturado": "2026-12-04T20:13:00.483Z",
+    "foto_ancho": 640,
+    "foto_alto": 426
+  },
+  {
+    "id": "san-pedro-2026-12-03-arranca-san-pedro-operativo-navidad-segura-y-en-paz-2026",
+    "municipio": "san-pedro",
+    "titulo": "Arranca San Pedro operativo “Navidad segura y en paz 2026”",
+    "fecha": "2026-12-03",
+    "url": "https://blog.sanpedro.gob.mx/news/arranca-san-pedro-operativo-navidad-segura-y-en-paz-2026/",
+    "clave": "https://blog.sanpedro.gob.mx/news/arranca-san-pedro-operativo-navidad-segura-y-en-paz-2026/",
+    "foto": "/avisos/san-pedro-2026-12-03-arranca-san-pedro-operativo-navidad-segura-y-en-paz-2026.webp",
+    "foto_original": "https://blog.sanpedro.gob.mx/wp-content/uploads/2026/12/blog-5596-b4c0.jpeg",
+    "capturado": "2026-12-07T20:35:17.023Z",
     "foto_ancho": 640,
     "foto_alto": 426
   },
@@ -114,6 +153,19 @@
     "capturado": "2026-12-03T16:05:48.228Z",
     "foto_ancho": 640,
     "foto_alto": 396
+  },
+  {
+    "id": "san-pedro-2026-12-02-enciende-san-pedro-pino-navideno-en-rufino-tamayo",
+    "municipio": "san-pedro",
+    "titulo": "Enciende San Pedro pino navideño en Rufino Tamayo",
+    "fecha": "2026-12-02",
+    "url": "https://blog.sanpedro.gob.mx/news/enciende-san-pedro-pino-navideno-en-rufino-tamayo/",
+    "clave": "https://blog.sanpedro.gob.mx/news/enciende-san-pedro-pino-navideno-en-rufino-tamayo/",
+    "foto": "/avisos/san-pedro-2026-12-02-enciende-san-pedro-pino-navideno-en-rufino-tamayo.webp",
+    "foto_original": "https://blog.sanpedro.gob.mx/wp-content/uploads/2026/12/blog-5590-8154.jpeg",
+    "capturado": "2026-12-07T20:35:18.868Z",
+    "foto_ancho": 640,
+    "foto_alto": 427
   },
   {
     "id": "escobedo-2026-12-02-llega-la-magia-de-la-navidad-a-escobedo-con-encendido-de",
