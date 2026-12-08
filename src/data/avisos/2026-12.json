@@ -1,5 +1,30 @@
 [
   {
+    "id": "san-pedro-2026-12-07-escucha-san-pedro-propuestas-de-ninas-y-ninos",
+    "municipio": "san-pedro",
+    "titulo": "Escucha San Pedro propuestas de niñas y niños",
+    "fecha": "2026-12-07",
+    "url": "https://blog.sanpedro.gob.mx/news/escucha-san-pedro-propuestas-de-ninas-y-ninos/",
+    "clave": "https://blog.sanpedro.gob.mx/news/escucha-san-pedro-propuestas-de-ninas-y-ninos/",
+    "foto": null,
+    "foto_original": "https://blog.sanpedro.gob.mx/wp-content/uploads/2026/12/blog-5602-24d1.jpeg",
+    "capturado": "2026-12-08T02:41:27.052Z",
+    "sin_foto": "menores"
+  },
+  {
+    "id": "monterrey-2026-12-07-gobierno-de-monterrey-suma-mas-de-4-mil-beneficiados-con",
+    "municipio": "monterrey",
+    "titulo": "Gobierno de Monterrey suma más de 4 mil beneficiados con `Maneja Seguro´",
+    "fecha": "2026-12-07",
+    "url": "https://www.monterrey.gob.mx/noticias/gobierno-de-monterrey-suma-m%C3%A1s-de-4-mil-beneficiados-con-maneja-seguro/",
+    "clave": "https://www.monterrey.gob.mx/noticias/gobierno-de-monterrey-suma-m%C3%A1s-de-4-mil-beneficiados-con-maneja-seguro/",
+    "foto": "/avisos/monterrey-2026-12-07-gobierno-de-monterrey-suma-mas-de-4-mil-beneficiados-con.webp",
+    "foto_original": "https://storage.googleapis.com/mty-cms-static-production/media/images/4_MANEJO.width-1600.jpg",
+    "capturado": "2026-12-08T02:41:20.054Z",
+    "foto_ancho": 640,
+    "foto_alto": 427
+  },
+  {
     "id": "san-pedro-2026-12-06-registran-desfiles-navidenos-de-san-pedro-asistencia-record",
     "municipio": "san-pedro",
     "titulo": "Registran desfiles navideños de San Pedro asistencia récord de 60 mil personas",
