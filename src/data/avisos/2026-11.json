@@ -143,6 +143,19 @@
     "foto_alto": 426
   },
   {
+    "id": "san-nicolas-2026-11-27-premia-san-nicolas-a-los-mejores-restaurantes-de-la-ciudad",
+    "municipio": "san-nicolas",
+    "titulo": "PREMIA SAN NICOLÁS A LOS MEJORES RESTAURANTES DE LA CIUDAD",
+    "fecha": "2026-11-27",
+    "url": "https://sanicolas.gob.mx/SITIO_OFICIAL_PC/Nota/Nota?Id=181",
+    "clave": "https://sanicolas.gob.mx/SITIO_OFICIAL_PC/Nota/Nota?Id=181",
+    "foto": "/avisos/san-nicolas-2026-11-27-premia-san-nicolas-a-los-mejores-restaurantes-de-la-ciudad.webp",
+    "foto_original": null,
+    "capturado": "2026-12-10T08:14:31.399Z",
+    "foto_ancho": 640,
+    "foto_alto": 422
+  },
+  {
     "id": "garcia-2026-11-27-inaugura-manuel-guerra-cavazos-nuevo-acceso-deprimido-a",
     "municipio": "garcia",
     "titulo": "Inaugura Manuel Guerra Cavazos nuevo acceso deprimido a Santa María",
@@ -271,6 +284,19 @@
     "capturado": "2026-11-26T20:08:10.063Z",
     "foto_ancho": 640,
     "foto_alto": 427
+  },
+  {
+    "id": "san-nicolas-2026-11-25-integra-san-nicolas-sistema-pase-para-erradicar-la-violencia",
+    "municipio": "san-nicolas",
+    "titulo": "INTEGRA SAN NICOLÁS SISTEMA PASE PARA ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES",
+    "fecha": "2026-11-25",
+    "url": "https://sanicolas.gob.mx/SITIO_OFICIAL_PC/Nota/Nota?Id=180",
+    "clave": "https://sanicolas.gob.mx/SITIO_OFICIAL_PC/Nota/Nota?Id=180",
+    "foto": "/avisos/san-nicolas-2026-11-25-integra-san-nicolas-sistema-pase-para-erradicar-la-violencia.webp",
+    "foto_original": null,
+    "capturado": "2026-12-10T08:14:31.438Z",
+    "foto_ancho": 640,
+    "foto_alto": 436
   },
   {
     "id": "san-pedro-2026-11-25-promueven-un-san-pedro-libre-de-violencia-contra-las-mujeres",
@@ -661,6 +687,19 @@
     "foto_alto": 427
   },
   {
+    "id": "san-nicolas-2026-11-18-explora-san-nicolas-posibilidad-de-obtener-apoyo-economico",
+    "municipio": "san-nicolas",
+    "titulo": "EXPLORA SAN NICOLÁS POSIBILIDAD DE OBTENER APOYO ECONÓMICO INTERNACIONAL PARA AMPLIAR PROYECTOS HÍDRICOS.",
+    "fecha": "2026-11-18",
+    "url": "https://sanicolas.gob.mx/SITIO_OFICIAL_PC/Nota/Nota?Id=179",
+    "clave": "https://sanicolas.gob.mx/SITIO_OFICIAL_PC/Nota/Nota?Id=179",
+    "foto": "/avisos/san-nicolas-2026-11-18-explora-san-nicolas-posibilidad-de-obtener-apoyo-economico.webp",
+    "foto_original": null,
+    "capturado": "2026-12-10T08:14:31.479Z",
+    "foto_ancho": 640,
+    "foto_alto": 360
+  },
+  {
     "id": "garcia-2026-11-18-anuncia-manuel-guerra-cavazos-acceso-deprimido-en-santa",
     "municipio": "garcia",
     "titulo": "Anuncia Manuel Guerra Cavazos acceso deprimido en Santa Maria en próximos días.",
@@ -762,6 +801,19 @@
     "capturado": "2026-11-18T20:00:54.469Z",
     "foto_ancho": 640,
     "foto_alto": 427
+  },
+  {
+    "id": "san-nicolas-2026-11-17-se-prepara-san-nicolas-para-temporada-invernal",
+    "municipio": "san-nicolas",
+    "titulo": "SE PREPARÁ SAN NICOLÁS PARA TEMPORADA INVERNAL",
+    "fecha": "2026-11-17",
+    "url": "https://sanicolas.gob.mx/SITIO_OFICIAL_PC/Nota/Nota?Id=178",
+    "clave": "https://sanicolas.gob.mx/SITIO_OFICIAL_PC/Nota/Nota?Id=178",
+    "foto": "/avisos/san-nicolas-2026-11-17-se-prepara-san-nicolas-para-temporada-invernal.webp",
+    "foto_original": null,
+    "capturado": "2026-12-10T08:14:31.512Z",
+    "foto_ancho": 640,
+    "foto_alto": 436
   },
   {
     "id": "san-pedro-2026-11-17-firma-san-pedro-acuerdo-con-la-uanl-para-medir-el-bienestar",
@@ -918,6 +970,18 @@
     "foto_alto": 426
   },
   {
+    "id": "san-nicolas-2026-11-13-anuncia-san-nicolas-torneo-de-beisbol-gallo-jugueton",
+    "municipio": "san-nicolas",
+    "titulo": "ANUNCIA SAN NICOLÁS TORNEO DE BÉISBOL \"GALLO JUGUETÓN\"",
+    "fecha": "2026-11-13",
+    "url": "https://sanicolas.gob.mx/SITIO_OFICIAL_PC/Nota/Nota?Id=177",
+    "clave": "https://sanicolas.gob.mx/SITIO_OFICIAL_PC/Nota/Nota?Id=177",
+    "foto": null,
+    "foto_original": null,
+    "capturado": "2026-12-10T08:14:31.547Z",
+    "sin_foto": "menores"
+  },
+  {
     "id": "guadalupe-2026-11-13-aplica-guadalupe-cero-tolerancia-a-acumuladores-de-basura",
     "municipio": "guadalupe",
     "titulo": "Aplica Guadalupe cero tolerancia a acumuladores de basura",
@@ -1072,6 +1136,19 @@
     "capturado": "2026-11-12T14:34:49.040Z",
     "foto_ancho": 640,
     "foto_alto": 426
+  },
+  {
+    "id": "san-nicolas-2026-11-11-desplegara-san-nicolas-mil-elementos-por-el-buen-fin",
+    "municipio": "san-nicolas",
+    "titulo": "DESPLEGARÁ SAN NICOLÁS MIL ELEMENTOS POR EL \"BUEN FIN\"",
+    "fecha": "2026-11-11",
+    "url": "https://sanicolas.gob.mx/SITIO_OFICIAL_PC/Nota/Nota?Id=176",
+    "clave": "https://sanicolas.gob.mx/SITIO_OFICIAL_PC/Nota/Nota?Id=176",
+    "foto": "/avisos/san-nicolas-2026-11-11-desplegara-san-nicolas-mil-elementos-por-el-buen-fin.webp",
+    "foto_original": null,
+    "capturado": "2026-12-10T08:14:31.547Z",
+    "foto_ancho": 640,
+    "foto_alto": 431
   },
   {
     "id": "garcia-2026-11-11-realiza-manuel-guerra-cavazos-el-dia-del-pueblo-con-una",
