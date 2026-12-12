@@ -263,11 +263,10 @@
     "fecha": "2026-10-12",
     "url": "https://garcia.gob.mx/generales/fortalece-manuel-guerra-cavazos-equipamiento-de-bomberos-con-la-llegada-del-segundo-camion-a-garcia/",
     "clave": "https://garcia.gob.mx/generales/fortalece-manuel-guerra-cavazos-equipamiento-de-bomberos-con-la-llegada-del-segundo-camion-a-garcia/",
-    "foto": "/avisos/garcia-2026-10-12-fortalece-manuel-guerra-cavazos-equipamiento-de-bomberos-con.webp",
+    "foto": null,
     "foto_original": "https://garcia.gob.mx/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-12-at-4.57.18-PM-1024x574.jpeg",
     "capturado": "2026-11-11T16:07:28.468Z",
-    "foto_ancho": 640,
-    "foto_alto": 359
+    "sin_foto": "antigua"
   },
   {
     "id": "escobedo-2026-10-12-reducen-en-escobedo-delitos-patrimoniales",
@@ -276,10 +275,9 @@
     "fecha": "2026-10-12",
     "url": "https://escobedo.gob.mx/?p=notas&a=20261012",
     "clave": "https://escobedo.gob.mx/?p=notas&a=20261012#1791926755",
-    "foto": "/avisos/escobedo-2026-10-12-reducen-en-escobedo-delitos-patrimoniales.webp",
+    "foto": null,
     "foto_original": "https://escobedo.gob.mx/notas/20261012/im00-1791926755.jpg",
     "capturado": "2026-11-11T16:07:20.881Z",
-    "foto_ancho": 640,
-    "foto_alto": 426
+    "sin_foto": "antigua"
   }
 ]
