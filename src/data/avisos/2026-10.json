@@ -250,11 +250,10 @@
     "fecha": "2026-10-14",
     "url": "https://escobedo.gob.mx/?p=notas&a=20261014",
     "clave": "https://escobedo.gob.mx/?p=notas&a=20261014#1792047708",
-    "foto": "/avisos/escobedo-2026-10-14-suenan-en-casa-rosa-las-campanas-de-la-vida-arranca-campana.webp",
+    "foto": null,
     "foto_original": "https://escobedo.gob.mx/notas/20261014/im00-1792047708.jpg",
     "capturado": "2026-11-11T16:07:19.050Z",
-    "foto_ancho": 640,
-    "foto_alto": 426
+    "sin_foto": "antigua"
   },
   {
     "id": "garcia-2026-10-12-fortalece-manuel-guerra-cavazos-equipamiento-de-bomberos-con",
