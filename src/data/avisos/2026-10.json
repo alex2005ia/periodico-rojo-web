@@ -237,11 +237,10 @@
     "fecha": "2026-10-15",
     "url": "https://escobedo.gob.mx/?p=notas&a=20261015",
     "clave": "https://escobedo.gob.mx/?p=notas&a=20261015#1792180503",
-    "foto": "/avisos/escobedo-2026-10-15-es-escobedo-primer-municipio-de-nl-en-capacitarse-sobre-la.webp",
+    "foto": null,
     "foto_original": "https://escobedo.gob.mx/notas/20261015/im00-1792180503.jpg",
     "capturado": "2026-11-11T16:07:17.224Z",
-    "foto_ancho": 640,
-    "foto_alto": 426
+    "sin_foto": "antigua"
   },
   {
     "id": "escobedo-2026-10-14-suenan-en-casa-rosa-las-campanas-de-la-vida-arranca-campana",
