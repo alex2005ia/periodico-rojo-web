@@ -1,5 +1,43 @@
 [
   {
+    "id": "guadalupe-2026-12-15-guadalupe-nos-mueve-a-la-escuela-suspendera-operaciones",
+    "municipio": "guadalupe",
+    "titulo": "Guadalupe Nos Mueve a la Escuela suspenderá operaciones",
+    "fecha": "2026-12-15",
+    "url": "https://guadalupe.gob.mx/noticia/guadalupe-nos-mueve-a-la-escuela-suspendera-operaciones",
+    "clave": "https://guadalupe.gob.mx/noticia/guadalupe-nos-mueve-a-la-escuela-suspendera-operaciones",
+    "foto": null,
+    "foto_original": "https://guadalupe.gob.mx/assets/noticias/guadalupe-nos-mueve-a-la-escuela-suspendera-operaciones/whatsapp-image-2026-12-15-at-09.15.55-(1).jpeg",
+    "capturado": "2026-12-15T20:51:45.362Z",
+    "sin_foto": "menores"
+  },
+  {
+    "id": "guadalupe-2026-12-15-continuan-descuentos-en-guadalupe-para-predial-y",
+    "municipio": "guadalupe",
+    "titulo": "Continúan descuentos en Guadalupe para Predial y modernización catastral",
+    "fecha": "2026-12-15",
+    "url": "https://guadalupe.gob.mx/noticia/continuan-descuentos-en-guadalupe-para-predial-y-modernizacion-catastral",
+    "clave": "https://guadalupe.gob.mx/noticia/continuan-descuentos-en-guadalupe-para-predial-y-modernizacion-catastral",
+    "foto": "/avisos/guadalupe-2026-12-15-continuan-descuentos-en-guadalupe-para-predial-y.webp",
+    "foto_original": "https://guadalupe.gob.mx/assets/noticias/continuan-descuentos-en-guadalupe-para-predial-y-modernizacion-catastral/whatsapp-image-2026-12-14-at-10.05.32-(2).jpeg",
+    "capturado": "2026-12-15T20:51:43.483Z",
+    "foto_ancho": 640,
+    "foto_alto": 426
+  },
+  {
+    "id": "guadalupe-2026-12-15-realiza-guadalupe-el-croqueton-navideno",
+    "municipio": "guadalupe",
+    "titulo": "Realiza Guadalupe el “Croquetón Navideño”",
+    "fecha": "2026-12-15",
+    "url": "https://guadalupe.gob.mx/noticia/realiza-guadalupe-el-croqueton-navideno",
+    "clave": "https://guadalupe.gob.mx/noticia/realiza-guadalupe-el-croqueton-navideno",
+    "foto": "/avisos/guadalupe-2026-12-15-realiza-guadalupe-el-croqueton-navideno.webp",
+    "foto_original": "https://guadalupe.gob.mx/assets/noticias/realiza-guadalupe-el-croqueton-navideno/whatsapp-image-2026-12-11-at-12.04.22-(1).jpeg",
+    "capturado": "2026-12-15T20:51:41.555Z",
+    "foto_ancho": 640,
+    "foto_alto": 426
+  },
+  {
     "id": "monterrey-2026-12-14-fortalece-adrian-de-la-garza-la-policia-de-monterrey-alcanza",
     "municipio": "monterrey",
     "titulo": "Fortalece Adrián de la Garza la Policía de Monterrey, alcanza los mil 800 elementos",
