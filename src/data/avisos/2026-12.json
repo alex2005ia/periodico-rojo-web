@@ -1,5 +1,44 @@
 [
   {
+    "id": "monterrey-2026-12-16-inaugura-adrian-de-la-garza-primera-fase-del-circuito-vial",
+    "municipio": "monterrey",
+    "titulo": "INAUGURA ADRIÁN DE LA GARZA PRIMERA FASE DEL CIRCUITO VIAL CUMBRES CON INVERSIÓN SUPERIOR A LOS 182 MILLONES DE PESOS",
+    "fecha": "2026-12-16",
+    "url": "https://www.monterrey.gob.mx/noticias/inaugura-adri%C3%A1n-de-la-garza-primera-fase-del-circuito-vial-cumbres-con-inversi%C3%B3n-superior-a-los-182-millones-de-pesos/",
+    "clave": "https://www.monterrey.gob.mx/noticias/inaugura-adri%C3%A1n-de-la-garza-primera-fase-del-circuito-vial-cumbres-con-inversi%C3%B3n-superior-a-los-182-millones-de-pesos/",
+    "foto": "/avisos/monterrey-2026-12-16-inaugura-adrian-de-la-garza-primera-fase-del-circuito-vial.webp",
+    "foto_original": "https://storage.googleapis.com/mty-cms-static-production/media/images/3_CUMBRE.width-1600.jpg",
+    "capturado": "2026-12-16T21:55:21.320Z",
+    "foto_ancho": 640,
+    "foto_alto": 427
+  },
+  {
+    "id": "monterrey-2026-12-16-avala-cabildo-de-monterrey-licencia-temporal-a-adrian-de-la",
+    "municipio": "monterrey",
+    "titulo": "Avala Cabildo de Monterrey licencia temporal a Adrián de la Garza",
+    "fecha": "2026-12-16",
+    "url": "https://www.monterrey.gob.mx/noticias/avala-cabildo-de-monterrey-licencia-temporal-a-adri%C3%A1n-de-la-garza/",
+    "clave": "https://www.monterrey.gob.mx/noticias/avala-cabildo-de-monterrey-licencia-temporal-a-adri%C3%A1n-de-la-garza/",
+    "foto": "/avisos/monterrey-2026-12-16-avala-cabildo-de-monterrey-licencia-temporal-a-adrian-de-la.webp",
+    "foto_original": "https://storage.googleapis.com/mty-cms-static-production/media/images/1_CABILDO.width-1600.jpg",
+    "capturado": "2026-12-16T21:55:17.484Z",
+    "foto_ancho": 640,
+    "foto_alto": 427
+  },
+  {
+    "id": "escobedo-2026-12-15-recorreran-desfiles-navidenos-calles-de-escobedo",
+    "municipio": "escobedo",
+    "titulo": "RECORRERÁN DESFILES NAVIDEÑOS CALLES DE ESCOBEDO",
+    "fecha": "2026-12-15",
+    "url": "https://escobedo.gob.mx/?p=notas&a=20261215",
+    "clave": "https://escobedo.gob.mx/?p=notas&a=20261215#1797451088",
+    "foto": "/avisos/escobedo-2026-12-15-recorreran-desfiles-navidenos-calles-de-escobedo.webp",
+    "foto_original": "https://escobedo.gob.mx/notas/20261215/im00-1797451088.jpg",
+    "capturado": "2026-12-16T21:55:26.410Z",
+    "foto_ancho": 640,
+    "foto_alto": 425
+  },
+  {
     "id": "san-pedro-2026-12-15-recibe-san-pedro-donativo-de-farmacias-del-ahorro-para",
     "municipio": "san-pedro",
     "titulo": "Recibe San Pedro donativo de Farmacias del Ahorro para fortalecer la atención médica gratuita",
@@ -166,6 +205,19 @@
     "capturado": "2026-12-12T06:45:43.111Z",
     "foto_ancho": 640,
     "foto_alto": 427
+  },
+  {
+    "id": "escobedo-2026-12-10-amplia-escobedo-su-infraestructura-pluvial-y-de-agua-potable",
+    "municipio": "escobedo",
+    "titulo": "AMPLÍA ESCOBEDO SU INFRAESTRUCTURA PLUVIAL Y DE AGUA POTABLE",
+    "fecha": "2026-12-10",
+    "url": "https://escobedo.gob.mx/?p=notas&a=20261210",
+    "clave": "https://escobedo.gob.mx/?p=notas&a=20261210#1797450828",
+    "foto": "/avisos/escobedo-2026-12-10-amplia-escobedo-su-infraestructura-pluvial-y-de-agua-potable.webp",
+    "foto_original": "https://escobedo.gob.mx/notas/20261210/im00-1797450828.jpg",
+    "capturado": "2026-12-16T21:55:28.068Z",
+    "foto_ancho": 640,
+    "foto_alto": 426
   },
   {
     "id": "san-pedro-2026-12-10-aprueba-cabildo-de-san-pedro-reglas-para-el-uso-de-scooters",
