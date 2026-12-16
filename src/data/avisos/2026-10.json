@@ -224,11 +224,10 @@
     "fecha": "2026-10-16",
     "url": "https://escobedo.gob.mx/?p=notas&a=20261016",
     "clave": "https://escobedo.gob.mx/?p=notas&a=20261016#1792180596",
-    "foto": "/avisos/escobedo-2026-10-16-lluvias-agravan-danos-en-barragan-por-drenaje-de-ayd-sin.webp",
+    "foto": null,
     "foto_original": "https://escobedo.gob.mx/notas/20261016/im00-1792180596.jpg",
     "capturado": "2026-11-11T16:07:15.391Z",
-    "foto_ancho": 640,
-    "foto_alto": 426
+    "sin_foto": "antigua"
   },
   {
     "id": "escobedo-2026-10-15-es-escobedo-primer-municipio-de-nl-en-capacitarse-sobre-la",
