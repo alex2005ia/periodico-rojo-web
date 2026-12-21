@@ -198,11 +198,10 @@
     "fecha": "2026-10-21",
     "url": "https://escobedo.gob.mx/?p=notas&a=20261021",
     "clave": "https://escobedo.gob.mx/?p=notas&a=20261021#1792801795",
-    "foto": "/avisos/escobedo-2026-10-21-entrega-escobedo-kits-oncologicos-a-mujeres-de-casa-en-rosa.webp",
+    "foto": null,
     "foto_original": "https://escobedo.gob.mx/notas/20261021/im00-1792801795.jpg",
     "capturado": "2026-11-11T16:07:11.732Z",
-    "foto_ancho": 640,
-    "foto_alto": 426
+    "sin_foto": "antigua"
   },
   {
     "id": "escobedo-2026-10-20-rehabilita-escobedo-pavimento-en-alianza-real",
