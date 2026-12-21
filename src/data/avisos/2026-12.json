@@ -1,5 +1,57 @@
 [
   {
+    "id": "guadalupe-2026-12-21-iluminan-calles-de-guadalupe-con-desfile-navideno",
+    "municipio": "guadalupe",
+    "titulo": "Iluminan calles de Guadalupe con Desfile Navideño",
+    "fecha": "2026-12-21",
+    "url": "https://guadalupe.gob.mx/noticia/iluminan-calles-de-guadalupe-con-desfile-navideno",
+    "clave": "https://guadalupe.gob.mx/noticia/iluminan-calles-de-guadalupe-con-desfile-navideno",
+    "foto": "/avisos/guadalupe-2026-12-21-iluminan-calles-de-guadalupe-con-desfile-navideno.webp",
+    "foto_original": "https://guadalupe.gob.mx/assets/noticias/iluminan-calles-de-guadalupe-con-desfile-navideno/whatsapp-image-2026-12-20-at-22.28.23-(1).jpeg",
+    "capturado": "2026-12-21T21:50:31.743Z",
+    "foto_ancho": 640,
+    "foto_alto": 426
+  },
+  {
+    "id": "guadalupe-2026-12-21-garantiza-guadalupe-recoleccion-de-basura-en-navidad-y-ano",
+    "municipio": "guadalupe",
+    "titulo": "Garantiza Guadalupe recolección de basura en Navidad y Año Nuevo",
+    "fecha": "2026-12-21",
+    "url": "https://guadalupe.gob.mx/noticia/garantiza-guadalupe-recoleccion-de-basura-en-navidad-y-ano-nuevo",
+    "clave": "https://guadalupe.gob.mx/noticia/garantiza-guadalupe-recoleccion-de-basura-en-navidad-y-ano-nuevo",
+    "foto": "/avisos/guadalupe-2026-12-21-garantiza-guadalupe-recoleccion-de-basura-en-navidad-y-ano.webp",
+    "foto_original": "https://guadalupe.gob.mx/assets/noticias/garantiza-guadalupe-recoleccion-de-basura-en-navidad-y-ano-nuevo/whatsapp-image-2026-12-20-at-08.01.17.jpeg",
+    "capturado": "2026-12-21T21:50:30.007Z",
+    "foto_ancho": 640,
+    "foto_alto": 426
+  },
+  {
+    "id": "monterrey-2026-12-21-realiza-policia-de-monterrey-operativo-preventivo-en",
+    "municipio": "monterrey",
+    "titulo": "REALIZA POLICÍA DE MONTERREY OPERATIVO PREVENTIVO EN COORDINACIÓN CON SEDENA",
+    "fecha": "2026-12-21",
+    "url": "https://www.monterrey.gob.mx/noticias/realiza-polic%C3%ADa-de-monterrey-operativo-preventivo-en-coordinaci%C3%B3n-con-sedena/",
+    "clave": "https://www.monterrey.gob.mx/noticias/realiza-polic%C3%ADa-de-monterrey-operativo-preventivo-en-coordinaci%C3%B3n-con-sedena/",
+    "foto": "/avisos/monterrey-2026-12-21-realiza-policia-de-monterrey-operativo-preventivo-en.webp",
+    "foto_original": "https://storage.googleapis.com/mty-cms-static-production/media/images/2_SEGURIDAD.width-1600.jpg",
+    "capturado": "2026-12-21T21:50:25.083Z",
+    "foto_ancho": 640,
+    "foto_alto": 366
+  },
+  {
+    "id": "escobedo-2026-12-20-disfrutan-en-escobedo-de-navifest-con-musica-y-espectaculos",
+    "municipio": "escobedo",
+    "titulo": "DISFRUTAN EN ESCOBEDO DE NAVIFEST CON MÚSICA Y ESPECTÁCULOS",
+    "fecha": "2026-12-20",
+    "url": "https://escobedo.gob.mx/?p=notas&a=20261220",
+    "clave": "https://escobedo.gob.mx/?p=notas&a=20261220#1797841277",
+    "foto": "/avisos/escobedo-2026-12-20-disfrutan-en-escobedo-de-navifest-con-musica-y-espectaculos.webp",
+    "foto_original": "https://escobedo.gob.mx/notas/20261220/im00-1797841277.jpg",
+    "capturado": "2026-12-21T21:50:33.847Z",
+    "foto_ancho": 640,
+    "foto_alto": 480
+  },
+  {
     "id": "monterrey-2026-12-19-realiza-monterrey-trabajos-de-mantenimiento-en-la-rotonda-de",
     "municipio": "monterrey",
     "titulo": "REALIZA MONTERREY TRABAJOS DE MANTENIMIENTO EN LA ROTONDA DE MEDEROS",
@@ -9,6 +61,19 @@
     "foto": "/avisos/monterrey-2026-12-19-realiza-monterrey-trabajos-de-mantenimiento-en-la-rotonda-de.webp",
     "foto_original": "https://storage.googleapis.com/mty-cms-static-production/media/images/2_MEDEROS.width-1600.jpg",
     "capturado": "2026-12-19T17:53:53.369Z",
+    "foto_ancho": 640,
+    "foto_alto": 480
+  },
+  {
+    "id": "escobedo-2026-12-18-inaugura-escobedo-estancia-temporal-para-el-adulto-mayor-en",
+    "municipio": "escobedo",
+    "titulo": "INAUGURA ESCOBEDO ESTANCIA TEMPORAL PARA EL ADULTO MAYOR EN ALIANZA REAL",
+    "fecha": "2026-12-18",
+    "url": "https://escobedo.gob.mx/?p=notas&a=20261218",
+    "clave": "https://escobedo.gob.mx/?p=notas&a=20261218#1797841126",
+    "foto": "/avisos/escobedo-2026-12-18-inaugura-escobedo-estancia-temporal-para-el-adulto-mayor-en.webp",
+    "foto_original": "https://escobedo.gob.mx/notas/20261218/im01-1797841126.jpg",
+    "capturado": "2026-12-21T21:50:35.518Z",
     "foto_ancho": 640,
     "foto_alto": 480
   },
