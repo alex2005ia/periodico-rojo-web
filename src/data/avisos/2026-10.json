@@ -185,11 +185,10 @@
     "fecha": "2026-10-22",
     "url": "https://escobedo.gob.mx/?p=notas&a=20261022",
     "clave": "https://escobedo.gob.mx/?p=notas&a=20261022#1792801918",
-    "foto": "/avisos/escobedo-2026-10-22-habilita-escobedo-visor-urbano-y-geoportal.webp",
+    "foto": null,
     "foto_original": "https://escobedo.gob.mx/notas/20261022/im00-1792801918.jpg",
     "capturado": "2026-11-11T16:07:09.908Z",
-    "foto_ancho": 640,
-    "foto_alto": 391
+    "sin_foto": "antigua"
   },
   {
     "id": "escobedo-2026-10-21-entrega-escobedo-kits-oncologicos-a-mujeres-de-casa-en-rosa",
