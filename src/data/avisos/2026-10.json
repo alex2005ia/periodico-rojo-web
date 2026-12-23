@@ -147,11 +147,10 @@
     "fecha": "2026-10-23",
     "url": "https://blog.sanpedro.gob.mx/news/reafirma-san-pedro-liderazgo-nacional-en-seguridad-y-servicios-publicos/",
     "clave": "https://blog.sanpedro.gob.mx/news/reafirma-san-pedro-liderazgo-nacional-en-seguridad-y-servicios-publicos/",
-    "foto": "/avisos/san-pedro-2026-10-23-reafirma-san-pedro-liderazgo-nacional-en-seguridad-y.webp",
+    "foto": null,
     "foto_original": "https://blog.sanpedro.gob.mx/wp-content/uploads/2026/10/blog-5391-5842.jpeg",
     "capturado": "2026-11-11T16:07:38.452Z",
-    "foto_ancho": 640,
-    "foto_alto": 426
+    "sin_foto": "antigua"
   },
   {
     "id": "san-pedro-2026-10-23-viste-san-pedro-de-rosa-a-la-nina-cangrejo-para-promover-la",
@@ -172,11 +171,10 @@
     "fecha": "2026-10-23",
     "url": "https://blog.sanpedro.gob.mx/news/refrenda-san-pedro-certificacion-internacional-green-flag-award-para-10-parques/",
     "clave": "https://blog.sanpedro.gob.mx/news/refrenda-san-pedro-certificacion-internacional-green-flag-award-para-10-parques/",
-    "foto": "/avisos/san-pedro-2026-10-23-refrenda-san-pedro-certificacion-internacional-green-flag.webp",
+    "foto": null,
     "foto_original": "https://blog.sanpedro.gob.mx/wp-content/uploads/2026/10/blog-5391-d388.jpeg",
     "capturado": "2026-11-11T16:07:36.605Z",
-    "foto_ancho": 640,
-    "foto_alto": 426
+    "sin_foto": "antigua"
   },
   {
     "id": "escobedo-2026-10-22-habilita-escobedo-visor-urbano-y-geoportal",
