@@ -97,11 +97,10 @@
     "fecha": "2026-10-27",
     "url": "https://blog.sanpedro.gob.mx/news/entrega-san-pedro-testamentos-gratuitos-a-familias-del-poniente/",
     "clave": "https://blog.sanpedro.gob.mx/news/entrega-san-pedro-testamentos-gratuitos-a-familias-del-poniente/",
-    "foto": "/avisos/san-pedro-2026-10-27-entrega-san-pedro-testamentos-gratuitos-a-familias-del.webp",
+    "foto": null,
     "foto_original": "https://blog.sanpedro.gob.mx/wp-content/uploads/2026/10/blog-5422-5447.jpeg",
     "capturado": "2026-11-11T16:07:34.756Z",
-    "foto_ancho": 640,
-    "foto_alto": 427
+    "sin_foto": "antigua"
   },
   {
     "id": "escobedo-2026-10-27-honran-con-altar-de-muertos-memoria-de-mascotas-fallecidas",
@@ -110,11 +109,10 @@
     "fecha": "2026-10-27",
     "url": "https://escobedo.gob.mx/?p=notas&a=20261027",
     "clave": "https://escobedo.gob.mx/?p=notas&a=20261027#1793138901",
-    "foto": "/avisos/escobedo-2026-10-27-honran-con-altar-de-muertos-memoria-de-mascotas-fallecidas.webp",
+    "foto": null,
     "foto_original": "https://escobedo.gob.mx/notas/20261027/im00-1793138901.jpg",
     "capturado": "2026-11-11T16:07:08.074Z",
-    "foto_ancho": 640,
-    "foto_alto": 480
+    "sin_foto": "antigua"
   },
   {
     "id": "escobedo-2026-10-26-honran-estudiantes-de-escobedo-legado-de-gonzalitos-con",
