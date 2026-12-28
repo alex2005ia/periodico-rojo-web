@@ -71,11 +71,10 @@
     "fecha": "2026-10-28",
     "url": "https://blog.sanpedro.gob.mx/news/elimina-san-pedro-rezago-en-permisos-de-construccion-de-vivienda/",
     "clave": "https://blog.sanpedro.gob.mx/news/elimina-san-pedro-rezago-en-permisos-de-construccion-de-vivienda/",
-    "foto": "/avisos/san-pedro-2026-10-28-elimina-san-pedro-rezago-en-permisos-de-construccion-de.webp",
+    "foto": null,
     "foto_original": "https://blog.sanpedro.gob.mx/wp-content/uploads/2026/10/blog-5414-04fa.jpg",
     "capturado": "2026-11-11T16:07:32.799Z",
-    "foto_ancho": 640,
-    "foto_alto": 427
+    "sin_foto": "antigua"
   },
   {
     "id": "escobedo-2026-10-28-fortalece-escobedo-acciones-para-la-prevencion-de-la",
@@ -84,11 +83,10 @@
     "fecha": "2026-10-28",
     "url": "https://escobedo.gob.mx/?p=notas&a=20261028",
     "clave": "https://escobedo.gob.mx/?p=notas&a=20261028#1793277898",
-    "foto": "/avisos/escobedo-2026-10-28-fortalece-escobedo-acciones-para-la-prevencion-de-la.webp",
+    "foto": null,
     "foto_original": "https://escobedo.gob.mx/notas/20261028/im00-1793277898.jpg",
     "capturado": "2026-11-11T16:07:06.242Z",
-    "foto_ancho": 640,
-    "foto_alto": 426
+    "sin_foto": "antigua"
   },
   {
     "id": "san-pedro-2026-10-27-entrega-san-pedro-testamentos-gratuitos-a-familias-del",
