@@ -58,11 +58,10 @@
     "fecha": "2026-10-29",
     "url": "https://escobedo.gob.mx/?p=notas&a=20261029",
     "clave": "https://escobedo.gob.mx/?p=notas&a=20261029#1793301190",
-    "foto": "/avisos/escobedo-2026-10-29-escobedo-refuerza-limpieza-y-seguridad-en-panteones-por-dia.webp",
+    "foto": null,
     "foto_original": "https://escobedo.gob.mx/notas/20261029/im00-1793301190.jpg",
     "capturado": "2026-11-11T16:07:04.408Z",
-    "foto_ancho": 640,
-    "foto_alto": 426
+    "sin_foto": "antigua"
   },
   {
     "id": "san-pedro-2026-10-28-elimina-san-pedro-rezago-en-permisos-de-construccion-de",
