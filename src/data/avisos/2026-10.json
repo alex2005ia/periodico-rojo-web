@@ -19,11 +19,10 @@
     "fecha": "2026-10-30",
     "url": "https://blog.sanpedro.gob.mx/news/prepara-san-pedro-panteones-municipales-para-el-dia-de-muertos/",
     "clave": "https://blog.sanpedro.gob.mx/news/prepara-san-pedro-panteones-municipales-para-el-dia-de-muertos/",
-    "foto": "/avisos/san-pedro-2026-10-30-prepara-san-pedro-panteones-municipales-para-el-dia-de.webp",
+    "foto": null,
     "foto_original": "https://blog.sanpedro.gob.mx/wp-content/uploads/2026/10/blog-5423-dfee.jpeg",
     "capturado": "2026-11-11T16:07:30.869Z",
-    "foto_ancho": 640,
-    "foto_alto": 427
+    "sin_foto": "antigua"
   },
   {
     "id": "garcia-2026-10-30-inauguran-clases-gratuitas-de-canotaje-en-la-playita-de",
@@ -32,11 +31,10 @@
     "fecha": "2026-10-30",
     "url": "https://garcia.gob.mx/generales/inauguran-clases-gratuitas-de-canotaje-en-la-playita-de-garcia/",
     "clave": "https://garcia.gob.mx/generales/inauguran-clases-gratuitas-de-canotaje-en-la-playita-de-garcia/",
-    "foto": "/avisos/garcia-2026-10-30-inauguran-clases-gratuitas-de-canotaje-en-la-playita-de.webp",
+    "foto": null,
     "foto_original": "https://garcia.gob.mx/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-03-at-2.17.25-PM-1024x575.jpeg",
     "capturado": "2026-11-11T16:07:26.764Z",
-    "foto_ancho": 640,
-    "foto_alto": 359
+    "sin_foto": "antigua"
   },
   {
     "id": "escobedo-2026-10-30-regresa-mictlan-a-escobedo-con-dos-noches-de-tradicion-y",
@@ -45,11 +43,10 @@
     "fecha": "2026-10-30",
     "url": "https://escobedo.gob.mx/?p=notas&a=20261030",
     "clave": "https://escobedo.gob.mx/?p=notas&a=20261030#1793397070",
-    "foto": "/avisos/escobedo-2026-10-30-regresa-mictlan-a-escobedo-con-dos-noches-de-tradicion-y.webp",
+    "foto": null,
     "foto_original": "https://escobedo.gob.mx/notas/20261030/im00-1793397070.jpg",
     "capturado": "2026-11-11T16:07:02.575Z",
-    "foto_ancho": 640,
-    "foto_alto": 425
+    "sin_foto": "antigua"
   },
   {
     "id": "escobedo-2026-10-29-escobedo-refuerza-limpieza-y-seguridad-en-panteones-por-dia",
