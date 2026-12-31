@@ -1,5 +1,18 @@
 [
   {
+    "id": "monterrey-2026-12-30-realiza-monterrey-operativo-integral-en-el-huajuco-previo-al",
+    "municipio": "monterrey",
+    "titulo": "Realiza Monterrey operativo integral en el Huajuco previo al regreso a clases",
+    "fecha": "2026-12-30",
+    "url": "https://www.monterrey.gob.mx/noticias/realiza-monterrey-operativo-integral-en-el-huajuco-previo-al-regreso-a-clases/",
+    "clave": "https://www.monterrey.gob.mx/noticias/realiza-monterrey-operativo-integral-en-el-huajuco-previo-al-regreso-a-clases/",
+    "foto": "/avisos/monterrey-2026-12-30-realiza-monterrey-operativo-integral-en-el-huajuco-previo-al.webp",
+    "foto_original": "https://storage.googleapis.com/mty-cms-static-production/media/images/LIMPIEZA_HUAJUCO_1.width-1600.jpg",
+    "capturado": "2026-12-31T00:25:50.702Z",
+    "foto_ancho": 640,
+    "foto_alto": 426
+  },
+  {
     "id": "guadalupe-2026-12-30-reforzara-guadalupe-operativo-de-vigilancia-ante-vecinos",
     "municipio": "guadalupe",
     "titulo": "Reforzará Guadalupe operativo de vigilancia ante vecinos ruidosos",
@@ -11,6 +24,18 @@
     "capturado": "2026-12-30T20:26:32.014Z",
     "foto_ancho": 640,
     "foto_alto": 480
+  },
+  {
+    "id": "monterrey-2026-12-29-lleva-dif-monterrey-mas-apoyo-a-familias-afectadas-por",
+    "municipio": "monterrey",
+    "titulo": "Lleva DIF Monterrey más apoyo a familias afectadas por incendio en la Colonia Industrial",
+    "fecha": "2026-12-29",
+    "url": "https://www.monterrey.gob.mx/noticias/lleva-dif-monterrey-m%C3%A1s-apoyo-a-familias-afectadas-por-incendio-en-la-colonia-industrial/",
+    "clave": "https://www.monterrey.gob.mx/noticias/lleva-dif-monterrey-m%C3%A1s-apoyo-a-familias-afectadas-por-incendio-en-la-colonia-industrial/",
+    "foto": null,
+    "foto_original": null,
+    "capturado": "2026-12-31T00:25:54.557Z",
+    "sin_foto": "menores"
   },
   {
     "id": "guadalupe-2026-12-29-advierte-proteccion-civil-de-guadalupe-por-riesgos-de",
