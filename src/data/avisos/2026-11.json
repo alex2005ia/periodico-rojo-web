@@ -1655,10 +1655,9 @@
     "fecha": "2026-11-01",
     "url": "https://escobedo.gob.mx/?p=notas&a=20261101",
     "clave": "https://escobedo.gob.mx/?p=notas&a=20261101#1793820778",
-    "foto": "/avisos/escobedo-2026-11-01-vive-escobedo-noche-de-arte-color-y-tradicion-con-mictlan.webp",
+    "foto": null,
     "foto_original": "https://escobedo.gob.mx/notas/20261101/im00-1793820778.jpg",
     "capturado": "2026-11-11T16:06:58.906Z",
-    "foto_ancho": 640,
-    "foto_alto": 426
+    "sin_foto": "antigua"
   }
 ]
